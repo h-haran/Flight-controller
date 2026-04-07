@@ -1,0 +1,12 @@
+CC0402KPX7R9BB104==> for 100 nf
+C0603C224K4RECAUTO==>for 220 nf
+GRM155R61A106ME11D==> for 10 µf
+TMK107ABJ225KA-T==> for 2.2 µf
+VJ1812A222JXGTW1HV==> for 2.2 nf
+resettable polyfuse USB3105-30-A ==> USB ID(Role selector Pin)
+CRG1210-U-220JT==> Resistor 22 ohm
+CRG2010-V-1000FT==> Resistor 100 ohm
+RMCF0603FT1K00==> Resistor for 1 Kohm
+RMCF0402FT10K0==> Resistor for 10 Khom
+MBR0540T1==>Schotky Rectifier for USB 2.0 
+
